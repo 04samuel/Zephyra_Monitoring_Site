@@ -176,8 +176,8 @@ log_index,timestamp,days_ago,extra_var,description,file_time
 1876,2026-11-21 00:18:48,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 20:43:42
 1974,2026-11-21 00:18:49,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 20:54:44
 2277,2026-11-21 00:18:50,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 21:27:49
-2627,2026-11-21 00:18:51,23.0,50.0,[Logs] Incomplete Event Log,2026-11-25 11:21:31
 2596,2026-11-21 00:18:51,23.0,50.0,[Logs] Incomplete Event Log,2026-11-25 11:21:31
+2627,2026-11-21 00:18:51,23.0,50.0,[Logs] Incomplete Event Log,2026-11-25 11:21:31
 2154,2026-11-21 00:18:53,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 21:16:47
 2429,2026-11-21 00:18:54,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 21:49:48
 2238,2026-11-21 00:18:55,23.0,50.0,[Logs] Incomplete Event Log,2026-11-20 21:27:49
@@ -208,14 +208,13 @@ log_index,timestamp,days_ago,extra_var,description,file_time
 1788,2026-12-04 04:43:47,10.0,21.0,[Battery] Low Power Mode Deactivated,2026-12-04 11:46:36
 146,2026-12-10 08:57:49,4.0,20.0,[Battery] Low Power Mode Activated,2026-12-10 15:13:39
 282,2026-12-10 19:14:50,4.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-11 03:50:39
-0,2026-12-10 21:44:00,3.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:17:47
+0,2026-12-10 21:44:00,3.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:32:46
 434,2026-12-11 07:07:50,3.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-11 15:40:56
-0,2026-12-11 09:37:00,3.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:17:47
+0,2026-12-11 09:37:00,3.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:32:46
 594,2026-12-11 19:41:50,3.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-12 04:15:40
-0,2026-12-11 22:11:00,2.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:17:47
+0,2026-12-11 22:11:00,2.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:32:46
 746,2026-12-12 07:32:51,2.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-12 16:09:40
-0,2026-12-12 10:02:00,2.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:17:47
+0,2026-12-12 10:02:00,2.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:32:46
 906,2026-12-12 20:08:50,2.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-13 04:43:39
-0,2026-12-12 22:38:00,1.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:17:47
+0,2026-12-12 22:38:00,1.0,51.0,[Logs] Missed HTS Scan,2026-12-14 21:32:46
 1015,2026-12-13 04:43:50,1.0,21.0,[Battery] Low Power Mode Deactivated,2026-12-13 08:00:42
-0,2026-12-14 17:08:00,0.0,52.0,[Logs] Missed LTS Scan,2026-12-14 21:17:47
