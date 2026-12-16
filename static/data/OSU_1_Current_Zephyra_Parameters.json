@@ -1,14 +1,14 @@
 {
     "station": "OSU_1",
-    "source_log": "OSU_1_2026-12-15__19-25-18_log_launcher.txt",
-    "timestamp": "15-12-2026 19:25:18",
+    "source_log": "OSU_1_2026-12-16__07-29-35_log_launcher.txt",
+    "timestamp": "16-12-2026 07:29:35",
     "AllEventTimeAdjustmentSec": 0.0,
     "Event0TimeAdjustmentSec": 0.0,
     "Event1TimeAdjustmentSec": 0.0,
     "Event0WaitTime": 600.0,
     "Event1WaitTime": 9000.0,
     "Event2WaitTime": 600.0,
-    "BatteryLimitStop": 40.0,
-    "BatteryLimitStart": 60.0,
+    "BatteryLimitStop": 5.0,
+    "BatteryLimitStart": 30.0,
     "BatteryLimitSwitch": 1.0
 }
