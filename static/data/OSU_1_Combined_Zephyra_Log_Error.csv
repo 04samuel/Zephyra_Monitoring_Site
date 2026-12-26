@@ -61,11 +61,11 @@ log_index,timestamp,days_ago,extra_var,description,file_time
 476,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 516,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 491,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
-479,2026-12-15 18:29:53,11.0,7.0,[Setup] Complete,2026-12-15 18:29:50
 489,2026-12-15 18:29:53,11.0,7.0,[Setup] Complete,2026-12-15 18:29:50
+496,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 501,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 506,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
-496,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
+479,2026-12-15 18:29:53,11.0,7.0,[Setup] Complete,2026-12-15 18:29:50
 531,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 521,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
 526,2026-12-15 18:29:53,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 18:29:50
@@ -75,6 +75,7 @@ log_index,timestamp,days_ago,extra_var,description,file_time
 544,2026-12-15 19:21:25,11.0,50.0,[Logs] Incomplete Event Log,2026-12-15 19:25:18
 570,2026-12-15 22:40:55,11.0,22.0,[Battery] Skipped Event Due To Low Power Mode,2026-12-16 07:29:35
 629,2026-12-16 07:29:43,10.0,21.0,[Battery] Low Power Mode Deactivated,2026-12-16 12:42:19
-889,2026-12-17 19:06:19,9.0,50.0,[Logs] Incomplete Event Log,2026-12-17 19:06:16
 887,2026-12-17 19:06:19,9.0,7.0,[Setup] Complete,2026-12-17 19:06:16
-0,2026-12-26 04:27:00,0.0,52.0,[Logs] Missed LTS Scan,2026-12-26 09:15:53
+889,2026-12-17 19:06:19,9.0,50.0,[Logs] Incomplete Event Log,2026-12-17 19:06:16
+0,2026-12-26 04:27:00,0.0,52.0,[Logs] Missed LTS Scan,2026-12-26 09:30:38
+0,2026-12-26 09:22:00,0.0,51.0,[Logs] Missed HTS Scan,2026-12-26 09:30:38
